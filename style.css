@@ -1,0 +1,71 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&family=Science+Gothic:wght@100..900&display=swap');
+
+
+*{
+padding: 0px;
+margin: 0px;
+box-sizing: border-box;
+font-family: Science Gothic;
+
+
+
+}
+
+body{
+background-color: rgb(0, 0, 0);
+font-size: 20px;
+
+}
+
+.topo{
+width: 100vw;
+display: flex;
+justify-content: center;
+}
+
+.conteiner-topo{
+background-color: whitesmoke;
+display: grid;
+grid-template-columns: 1fr 1fr 1fr;
+align-items: center;
+justify-items: center;
+width: 900px;
+height: 250px;
+}
+
+.conteiner-topo>div {
+
+padding: 10px;
+
+}
+
+.conteiner-topo> div p{
+
+    font-size: 22px;
+text-align: center;
+
+}
+
+.conteiner-topo>div input{
+height: 30px;
+width: 275px;
+border-radius: 11px;
+padding-left: 10px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
